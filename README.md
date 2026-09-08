@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0031-next-permutation](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0031-next-permutation/) | Medium |
 | [0041-first-missing-positive](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -44,4 +45,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0031-next-permutation](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0031-next-permutation/) | Medium |
 <!---LeetCode Topics End-->
