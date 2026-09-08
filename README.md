@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0525-contiguous-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Hash Table
@@ -30,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0525-contiguous-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Union-Find
