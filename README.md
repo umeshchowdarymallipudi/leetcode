@@ -33,10 +33,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0525-contiguous-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -103,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
