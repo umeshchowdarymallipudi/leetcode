@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0525-contiguous-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0031-next-permutation](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0031-next-permutation/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
