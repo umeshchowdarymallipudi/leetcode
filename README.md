@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
@@ -107,4 +108,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0075-sort-colors/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 <!---LeetCode Topics End-->
