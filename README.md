@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0622-design-circular-queue/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,8 +134,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0622-design-circular-queue/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0933-number-of-recent-calls/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0933-number-of-recent-calls](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0933-number-of-recent-calls/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
