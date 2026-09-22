@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0649-dota2-senate](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0649-dota2-senate/) | Medium |
 | [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -110,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0649-dota2-senate](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0649-dota2-senate/) | Medium |
 | [0763-partition-labels](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0763-partition-labels/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -133,6 +135,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0622-design-circular-queue/) | Medium |
+| [0649-dota2-senate](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0649-dota2-senate/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/umeshchowdarymallipudi/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Data Stream
